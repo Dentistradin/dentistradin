@@ -25,6 +25,6 @@ body{background:radial-gradient(ellipse 70% 720px at 72% 230px,#9868719c,transpa
 
 /* Signature monogram only: retain the existing header footprint. */
 .brand .monogram{display:flex;align-items:center;flex-shrink:0;letter-spacing:0;direction:ltr}
-.brand .monogram svg{display:block;width:1.32em;height:1.14em;overflow:visible;color:var(--gold)}
+.brand .monogram img{display:block;width:1.32em;height:1.14em;object-fit:contain;color:var(--gold)}
 .brand .monogram:after{content:none}
-@media(max-width:360px){.brand .monogram{display:flex}.brand .monogram svg{width:1.15em;height:1em}}
+@media(max-width:360px){.brand .monogram{display:flex}.brand .monogram img{width:1.15em;height:1em}}
