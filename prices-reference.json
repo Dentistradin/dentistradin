@@ -1,0 +1,100 @@
+{
+  "usd_display_rate_rsd_per_usd": 100,
+  "categories": [
+    {
+      "category": "Consultations",
+      "services": [
+        {
+          "name": "Initial consultation",
+          "rsd": 3000
+        },
+        {
+          "name": "Dental X-ray",
+          "rsd": 500
+        }
+      ]
+    },
+    {
+      "category": "Restorative Therapy",
+      "services": [
+        {
+          "name": "Aesthetic restoration of a front tooth",
+          "rsd": 15000
+        },
+        {
+          "name": "Standard cavity treatment",
+          "rsd": 12000
+        },
+        {
+          "name": "Core build-up",
+          "rsd": 15000
+        }
+      ]
+    },
+    {
+      "category": "Teeth Whitening",
+      "services": [
+        {
+          "name": "At-home whitening with trays",
+          "rsd": 30000
+        },
+        {
+          "name": "In-office whitening",
+          "rsd": 40000
+        }
+      ]
+    },
+    {
+      "category": "Prosthodontics",
+      "services": [
+        {
+          "name": "Temporary crown",
+          "rsd": 5000
+        },
+        {
+          "name": "Crown",
+          "rsd": 50000
+        },
+        {
+          "name": "Inlay / Onlay",
+          "rsd": 40000
+        },
+        {
+          "name": "Ceramic veneer",
+          "rsd": 50000
+        }
+      ]
+    },
+    {
+      "category": "Hygiene & Prevention",
+      "services": [
+        {
+          "name": "Professional cleaning (AirFlow, ultrasound, polishing, fluoridation)",
+          "rsd": 10000
+        },
+        {
+          "name": "Periodontal cleaning",
+          "rsd": 16000
+        }
+      ]
+    },
+    {
+      "category": "Extraction",
+      "services": [
+        {
+          "name": "Simple tooth extraction",
+          "rsd": 15000
+        }
+      ]
+    },
+    {
+      "category": "Root Canal Treatment",
+      "services": [
+        {
+          "name": "Root canal treatment — per root",
+          "rsd": 8000
+        }
+      ]
+    }
+  ]
+}

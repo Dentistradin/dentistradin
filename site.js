@@ -1,0 +1,1 @@
+function openFee(){const id=location.hash.slice(1);if(/^fee-[0-6]$/.test(id)){const fee=document.getElementById(id);if(fee){fee.open=true;fee.scrollIntoView({block:'start'});}}}window.addEventListener('hashchange',openFee);openFee();document.querySelectorAll('.feature-price').forEach(a=>a.addEventListener('click',()=>{const f=document.querySelector(a.hash);if(f)f.open=true;}));
