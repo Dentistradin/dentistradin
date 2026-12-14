@@ -1,0 +1,159 @@
+{
+  "index.html": {
+    "data_i_original": 42,
+    "data_i_differences": [],
+    "fee_groups_same": true,
+    "nav_same": true,
+    "fee_order": [
+      "fee-0",
+      "fee-4",
+      "fee-1",
+      "fee-3",
+      "fee-5",
+      "fee-6",
+      "fee-2"
+    ],
+    "external_links_missing": []
+  },
+  "sr.html": {
+    "data_i_original": 42,
+    "data_i_differences": [],
+    "fee_groups_same": true,
+    "nav_same": true,
+    "fee_order": [
+      "fee-0",
+      "fee-4",
+      "fee-1",
+      "fee-3",
+      "fee-5",
+      "fee-6",
+      "fee-2"
+    ],
+    "external_links_missing": []
+  },
+  "fa.html": {
+    "data_i_original": 42,
+    "data_i_differences": [],
+    "fee_groups_same": true,
+    "nav_same": true,
+    "fee_order": [
+      "fee-0",
+      "fee-4",
+      "fee-1",
+      "fee-3",
+      "fee-5",
+      "fee-6",
+      "fee-2"
+    ],
+    "external_links_missing": []
+  },
+  "browser": [
+    {
+      "width": 390,
+      "viewport": 390,
+      "hero": 648.421875,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "mobileMenuOpened": true,
+      "feeOpened": true,
+      "errors": [],
+      "lang": "index"
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "hero": 877.234375,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "index"
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "hero": 573.828125,
+      "art": 1448,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "index"
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "hero": 648.421875,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "mobileMenuOpened": true,
+      "feeOpened": true,
+      "errors": [],
+      "lang": "sr"
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "hero": 905.578125,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "sr"
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "hero": 573.828125,
+      "art": 1448,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "sr"
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "hero": 625.65625,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "mobileMenuOpened": true,
+      "feeOpened": true,
+      "errors": [],
+      "lang": "fa"
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "hero": 897.6875,
+      "art": 970,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "fa"
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "hero": 573.828125,
+      "art": 1448,
+      "feeLast": "fee-2",
+      "brokenImages": [],
+      "feeOpened": true,
+      "errors": [],
+      "lang": "fa"
+    }
+  ],
+  "notes": [
+    "Visual asset cropped directly from user-approved 290BA4CB-D50E-488D-A8E7-556F9B149FF6.webp. Only the transition strip to the left of portrait was masked/inpainted to remove baked English lettering.",
+    "Browser local navigation blocked; rendered using inlined local HTML/CSS/JS and image data, with fallback fonts.",
+    "Approved portrait/clinic visual and service illustrations are derived from approved mockup, not separately verified original photography."
+  ]
+}
