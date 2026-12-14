@@ -1,4 +1,1 @@
-Visual asset cropped directly from user-approved 290BA4CB-D50E-488D-A8E7-556F9B149FF6.webp. Only the transition strip to the left of portrait was masked/inpainted to remove baked English lettering.
-Browser local navigation blocked; rendered using inlined local HTML/CSS/JS and image data, with fallback fonts.
-Approved portrait/clinic visual and service illustrations are derived from approved mockup, not separately verified original photography.
-Original data-i text, pricing groups and navigation retained across all three languages. Whitening last.
+This edition uses the final user-accepted generated reference directly. The portrait, neck, suit, background and decoration on the right are unchanged pixels from that reference. Left-side interface removed from artwork and implemented as HTML; native source image resolution is retained. Service pictures are crops of the same reference, not independent high-resolution photos. Existing localized content, pricing and contact links retained except navigation CTA wording. The supplied image is AI-generated, not an original photograph. No deployment.

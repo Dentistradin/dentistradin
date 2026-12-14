@@ -15,19 +15,6 @@
       ]
     },
     {
-      "category": "Teeth Whitening",
-      "services": [
-        {
-          "name": "At-home whitening with trays",
-          "rsd": 30000
-        },
-        {
-          "name": "In-office whitening",
-          "rsd": 40000
-        }
-      ]
-    },
-    {
       "category": "Hygiene & Prevention",
       "services": [
         {
@@ -44,12 +31,12 @@
       "category": "Restorative Therapy",
       "services": [
         {
-          "name": "Aesthetic restoration of a front tooth",
-          "rsd": 15000
-        },
-        {
           "name": "Standard cavity treatment",
           "rsd": 12000
+        },
+        {
+          "name": "Aesthetic restoration of a front tooth",
+          "rsd": 15000
         },
         {
           "name": "Core build-up",
@@ -62,7 +49,7 @@
       "services": [
         {
           "name": "Temporary crown",
-          "rsd": 5000
+          "rsd": 3000
         },
         {
           "name": "Crown",
@@ -93,6 +80,19 @@
         {
           "name": "Root canal treatment — per root",
           "rsd": 8000
+        }
+      ]
+    },
+    {
+      "category": "Teeth Whitening",
+      "services": [
+        {
+          "name": "At-home whitening with trays",
+          "rsd": 30000
+        },
+        {
+          "name": "In-office whitening",
+          "rsd": 40000
         }
       ]
     }
