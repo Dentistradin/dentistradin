@@ -1,1 +1,4 @@
-V4: Targeted copy and treatment-order revision of Editorial V3. No layout, image, color, location or SEO asset changes. Fee numbering removed. All 15 fees per language unchanged.
+Visual asset cropped directly from user-approved 290BA4CB-D50E-488D-A8E7-556F9B149FF6.webp. Only the transition strip to the left of portrait was masked/inpainted to remove baked English lettering.
+Browser local navigation blocked; rendered using inlined local HTML/CSS/JS and image data, with fallback fonts.
+Approved portrait/clinic visual and service illustrations are derived from approved mockup, not separately verified original photography.
+Original data-i text, pricing groups and navigation retained across all three languages. Whitening last.
